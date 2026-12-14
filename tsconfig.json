@@ -6,7 +6,9 @@
         "baseUrl": ".",
         "paths": {
             "@/*": ["src/*"]
-        }
+        },
+        "moduleResolution": "bundler",
+        "ignoreDeprecations": "6.0"
     },
     "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.vue"]
 }
