@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import HomePage from '@/pages/HomePage.vue'
 import CheckListPage from '@/pages/CheckListPage.vue'
 import PortfolioPage from '@/pages/PortfolioPage.vue'
+import RegistrationPage from '@/pages/RegistrationPage.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -28,6 +29,11 @@ const router = createRouter({
       path: '/checklist',
       name: 'checklist',
       component: CheckListPage
+    },
+    {
+      path: '/registration',
+      name: 'registration',
+      component: RegistrationPage
     }
   ],
 })
